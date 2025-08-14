@@ -1,0 +1,40 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background: #f5f3f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh
+}
+#card{
+    width: 480px;
+    padding: 24px;
+    background: white;
+    box-shadow: 0 16px 8px 0px rgba(0,0,0,0.2);
+    border-left: 15px groove red;
+}
+#title{
+    font-family: sans-serif;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 16px;
+}
+p{
+    font-family: Verdana;
+    color: #323232;
+   
+}
+#btn_1{
+    border:none;
+    padding: 8px 24px;
+    margin-bottom: 12px;
+    margin-right: 12px;
+    
+}
+#btn_1:hover {
+    background: #e95959 !important;
+    color: white;
+} 
